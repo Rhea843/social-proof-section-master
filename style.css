@@ -1,0 +1,213 @@
+@import url(https://fonts.googleapis.com/css?family=League+Spartan:100,200,300,regular,500,600,700,800,900);
+
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "League Spartan", sans-serif;
+    margin: 90px 90px;
+}
+.header{
+    width: 250px;
+    
+    color: hsl(300, 43%, 22%);
+}
+.flex1{
+    display: flex;
+    
+}
+.text-flex{
+    display: flex;
+    flex-direction: column;
+}
+.reviews{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+.ratings-container1,
+.ratings-container2,
+.ratings-container3{
+    display:flex;
+    align-items: flex-start;
+    background-color: hsl(335, 79%, 95%);
+    width: 350px;
+    padding-top: 13px;
+    padding-bottom: 13px;
+    padding-right: 13px;
+    border-radius: 4px;
+    justify-content: center;
+    gap: 85px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    
+}
+.ratings-container1{
+    margin-left: 65px;
+}
+.ratings-container2{
+    margin-left: 125px;
+}
+.ratings-container3{
+    margin-left: 175px;
+}
+.stars{
+    display: flex;
+    width: 12px;
+    height: 12px;
+    padding-left: 20px;
+    gap: 4px;
+
+}
+.ratings{
+  color: hsl(300, 43%, 22%); 
+
+}
+.service-info{
+    width: 370px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: hsl(300, 43%, 22%);
+    line-height: 22px;
+    font-weight: 300;
+
+    
+}
+.comments{
+    display: flex;
+    gap: 25px;
+}
+
+.comment1,
+.comment2,
+.comment3{
+    
+    background-color: hsl(300, 43%, 22%);
+    border-radius: 8px;
+    
+    height:220px;
+    width: 350px;
+}
+.comment1{
+    margin-top: 45px;
+}
+.comment2{
+    margin-top:65px;
+}
+.comment3{
+    margin-top:85px;
+}
+.user-comment{
+    color:white;
+    width:270px;
+    margin-left: 30px;
+    margin-top: 25px;
+    font-weight: 300;
+    line-height: 22px;
+}
+.user-image{
+    margin-left: 30px;
+    border-radius: 50%;
+    width:45px;
+    height:45px;
+    margin-top: 25px;
+    object-fit: cover;
+    
+}
+.profile-info{
+    display: flex;
+    
+}
+.user-info{
+    display:flex;
+    flex-direction: column;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.user-name{
+    color: white;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+.profile-status{
+    color:hsl(333, 80%, 67%);
+}
+@media(max-width: 765px){
+    .container{
+    display: flex;
+    flex-direction: column;
+    }
+    .flex1{
+        display: flex;
+        flex-direction: column;
+    }
+    .comments{
+        display:flex;
+        flex-direction: column;
+        gap:8px;
+        
+    }
+    .comment1,
+    .comment2,
+    .comment3{
+     margin-top: 10px;
+     width: 210px;
+     height: 200px;
+     margin-left: -10px;
+    }
+    .reviews{
+        margin-left: 0px;
+        margin-bottom: 20px;
+    }
+    .ratings-container1,
+    .ratings-container2,
+    .ratings-container3{
+        margin-left: 0px;
+     flex-direction: column;
+     align-content: center;
+     justify-content: center;
+     height: 80px;
+     gap:10px;
+     padding-left:30px;
+     width:215px;
+    }
+    .ratings{
+        font-size:0.8rem;
+        font-weight: 400;
+    }
+    .user-image{
+        margin-left: 15px;
+        border-radius: 50%;
+        width:35px;
+        height:35px;
+        margin-top: 15px;
+        object-fit: cover;
+        
+    }
+    .user-name{
+        font-weight: 600;
+        font-size: 0.7rem;
+    }
+    .profile-status{
+        font-size: 0.7rem;
+    }
+    .user-info{
+        margin-left: 10px;
+        margin-top: 20px;
+    }
+    .user-comment{
+        width:170px;
+        margin-left: 15px;
+        margin-top: 30px;
+        font-weight: 300;
+        line-height: 22px;
+        font-size: 10px;
+        width:189px;
+    }
+
+}
